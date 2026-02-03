@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sleep Well - Sleep Habit Logger</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Start Page -->
+    <div id="startPage" class="page active">
+        <header>
+            <div class="logo"><img src="images/home.png" alt="Sleep Well"></div>
+            <div class="header-center">
+                <h1 class="app-title">Sleep Well</h1>
+                <p class="subtitle">Sleep Habit Logger</p>
+            </div>
+            <div class="header-icons">
+                <span class="icon"><img src="images/Call.png" alt="Phone"></span>
+                <span class="icon"><img src="images/email.png" alt="Mail"></span>
+                <span class="icon"><img src="images/contact text.png" alt="Text"></span>
+            </div>
+        </header>
+        
+        <main class="start-content">
+            <h2>Welcome To Sleep Well</h2>
+            <p class="description">
+                SleepWell helps you build healthier sleep habits by tracking<br>
+                your bedtimes and wake-up times. Log your sleep, view<br>
+                patterns, and gain insights to improve consistency.
+            </p>
+            <button id="startBtn" class="primary-btn">START NOW</button>
+        </main>
+        
+        <footer>
+            <p>Copyright © 2025 Pranav Rupani</p>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+        </footer>
+    </div>
+
+    <!-- User Input Page -->
+    <div id="userPage" class="page">
+        <header>
+            <div class="logo"><img src="images/home.png" alt="Sleep Well"></div>
+            <div class="header-center">
+                <h1 class="app-title">Sleep Well</h1>
+                <p class="subtitle">Sleep Habit Logger</p>
+            </div>
+            <div class="header-icons">
+                <span class="icon"><img src="images/Call.png" alt="Phone"></span>
+                <span class="icon"><img src="images/email.png" alt="Mail"></span>
+                <span class="icon"><img src="images/contact text.png" alt="Text"></span>
+            </div>
+        </header>
+        
+        <main class="input-content">
+            <form id="sleepForm">
+                <div class="day-entry">
+                    <label class="day-label">Day 1</label>
+                    <div class="entry-fields">
+                        <div class="field-group">
+                            <label>Sleep Time <span class="required">*</span></label>
+                            <input type="time" id="sleep1" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Wake Up Time <span class="required">*</span></label>
+                            <input type="time" id="wake1" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Total Duration</label>
+                            <input type="text" id="duration1" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-entry">
+                    <label class="day-label">Day 2</label>
+                    <div class="entry-fields">
+                        <div class="field-group">
+                            <label>Sleep Time <span class="required">*</span></label>
+                            <input type="time" id="sleep2" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Wake Up Time <span class="required">*</span></label>
+                            <input type="time" id="wake2" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Total Duration</label>
+                            <input type="text" id="duration2" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-entry">
+                    <label class="day-label">Day 3</label>
+                    <div class="entry-fields">
+                        <div class="field-group">
+                            <label>Sleep Time <span class="required">*</span></label>
+                            <input type="time" id="sleep3" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Wake Up Time <span class="required">*</span></label>
+                            <input type="time" id="wake3" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Total Duration</label>
+                            <input type="text" id="duration3" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="day-entry">
+                    <label class="day-label">Day 4</label>
+                    <div class="entry-fields">
+                        <div class="field-group">
+                            <label>Sleep Time <span class="required">*</span></label>
+                            <input type="time" id="sleep4" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Wake Up Time <span class="required">*</span></label>
+                            <input type="time" id="wake4" required step="60" value="00:00" class="default-value" data-touched="false">
+                        </div>
+                        <div class="field-group">
+                            <label>Total Duration</label>
+                            <input type="text" id="duration4" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="additionalDays"></div>
+                <div id="errorMessage" class="error-message"></div>
+
+                <button type="button" id="addDayBtn" class="add-day-btn">+ Add Another Day</button>
+                <button type="submit" class="submit-btn">CLICK HERE TO SEE RESULTS</button>
+            </form>
+        </main>
+        
+        <footer>
+            <p>Copyright © 2025 Pranav Rupani</p>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+        </footer>
+    </div>
+
+    <!-- Results Page -->
+    <div id="resultsPage" class="page">
+        <header>
+            <div class="logo"><img src="images/home.png" alt="Sleep Well"></div>
+            <div class="header-center">
+                <h1 class="app-title">Sleep Well</h1>
+                <p class="subtitle">Sleep Habit Logger</p>
+            </div>
+            <div class="header-icons">
+                <span class="icon"><img src="images/Call.png" alt="Phone"></span>
+                <span class="icon"><img src="images/email.png" alt="Mail"></span>
+                <span class="icon"><img src="images/contact text.png" alt="Text"></span>
+            </div>
+        </header>
+        
+        <main class="results-content">
+            <h2>Your Sleep Insights</h2>
+            <p class="insights-subtitle">Here's how you've been sleeping this week</p>
+            
+            <div class="chart-container">
+                <canvas id="sleepChart"></canvas>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-box">
+                    <h4>Average Sleep Duration</h4>
+                    <p id="avgDuration" class="stat-value">--</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Best Night</h4>
+                    <p id="bestNight" class="stat-value">--</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Worst Night</h4>
+                    <p id="worstNight" class="stat-value">--</p>
+                </div>
+            </div>
+
+            <button id="goBackBtn" class="secondary-btn">Go Back to add more</button>
+        </main>
+        
+        <footer>
+            <p>Copyright © 2025 Pranav Rupani</p>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
